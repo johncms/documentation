@@ -1094,7 +1094,7 @@ JavaScript обновляет поиск и загрузку на месте, с
 
 `workspace.listing` и defaults владельца `_workspace.listing` допускают:
 
-- `columns`: упорядоченный список `author`, `created_at`, `updated_at`, `views`, `section`.
+- `columns`: упорядоченный список `id`, `author`, `created_at`, `updated_at`, `views`, `section`.
   Дополнительные поля с `in_list` продолжают выводиться отдельно; авторы загружаются пакетом.
 - `filters`: список доступных дополнительных фильтров `author`, `created_at`, `views`.
   Поиск, статус и иерархический раздел остаются базовыми фильтрами.
