@@ -59,6 +59,7 @@
 * [Системные уведомления](moduli/system-notification-provider.md)
 * [Блок главной страницы](moduli/homepage-block-provider.md)
 * [Главная панели управления](moduli/admin-dashboard.md)
+* [Комментарии к объектам модуля](moduli/comment-subject.md)
 * [Лента комментариев](moduli/comment-feed-source.md)
 
 ## Мультиязычность
