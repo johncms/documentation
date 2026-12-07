@@ -17,7 +17,7 @@ metaLinks:
 Исходники стилей и скриптов темы лежат в папке **themes/имя\_темы/src**:
 
 * **src/scss** — стили сайта, главный файл `app.scss` подключает остальные;
-* **src/js** — скрипты сайта, главный файл `app.js`;
+* **src/js** — скрипты сайта, главный файл `app.ts`;
 * **src/admin** — то же самое для админ-панели.
 
 Собранные файлы попадают в **public/build**, потому что корнем сайта (document root) является
@@ -34,7 +34,7 @@ metaLinks:
 
 ```php
 'entries' => [
-    'public' => 'themes/default/src/js/app.js',
+    'public' => 'themes/default/src/js/app.ts',
     'admin'  => 'themes/default/src/admin/js/app.js',
 ],
 ```
@@ -57,7 +57,7 @@ return [
     'name'    => 'My theme',
     'parent'  => 'default',
     'entries' => [
-        'public' => 'themes/my_theme/src/js/app.js',
+        'public' => 'themes/my_theme/src/js/app.ts',
     ],
     'settings' => [],
 ];
