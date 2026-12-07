@@ -35,7 +35,7 @@ metaLinks:
 ```php
 'entries' => [
     'public' => 'themes/default/src/js/app.ts',
-    'admin'  => 'themes/default/src/admin/js/app.js',
+    'admin'  => 'themes/default/src/admin/js/app.ts',
 ],
 ```
 
